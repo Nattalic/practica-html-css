@@ -1,0 +1,45 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.tooltip {
+    position: relative; 
+    
+    /*Sirve para que cualquier elemento posicionado absolutamente dentro de .tooltip 
+    (como .tooltip-text) tome como referencia este contenedor y no todo el documento.*/
+    
+    display: inline-block;
+}
+
+.tooltip-icon {
+    background-color: #2f80ed;
+    color: white;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.tooltip-icon:hover {
+    background-color: #1c6bc6;
+}
+
+.tooltip-text {
+    visibility: hidden;
+    background-color: #2f80ed;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    position: absolute;
+    top: 50%;
+    left: 110%;
+}
+
+.tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
